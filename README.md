@@ -1,5 +1,4 @@
-# SOX2-Promoter-Methylation-Breast-Cancer
-Computational analysis of SOX2 promoter DNA methylation, CpG signature selection, machine-learning classification and external validation in breast cancer.
+
 # SOX2-Promoter-Methylation-Breast-Cancer
 Code and computational analysis outputs for the study of SOX2 promoter-associated CpG methylation in breast cancer
 
