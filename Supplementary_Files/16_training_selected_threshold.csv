@@ -1,0 +1,2 @@
+"Selected_threshold","OOF_Sensitivity","OOF_Specificity","Rule"
+0.76,0.904153354632588,0.789473684210526,"Maximum specificity subject to OOF sensitivity >= 0.90"

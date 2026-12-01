@@ -1,0 +1,2 @@
+"Dataset","N","Tumour","Normal","Accuracy","Sensitivity","Specificity","Precision","F1","Balanced_Accuracy","AUC","AUC_CI_Lower","AUC_CI_Upper","TP","TN","FP","FN"
+"GSE69914_external_frozen_model_OOF_threshold",355,305,50,0.909859154929577,0.934426229508197,0.76,0.95959595959596,0.946843853820598,0.847213114754098,0.935409836065573,0.901263143648131,0.969556528483016,285,38,12,20

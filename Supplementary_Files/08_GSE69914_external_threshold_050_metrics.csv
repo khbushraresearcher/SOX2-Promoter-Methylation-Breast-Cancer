@@ -1,0 +1,2 @@
+"Dataset","N","Tumour","Normal","Accuracy","Sensitivity","Specificity","Precision","F1","Balanced_Accuracy","AUC","AUC_CI_Lower","AUC_CI_Upper","TP","TN","FP","FN"
+"GSE69914_external_frozen_model",355,305,50,0.864788732394366,0.99672131147541,0.06,0.866096866096866,0.926829268292683,0.528360655737705,0.935409836065573,0.901263143648131,0.969556528483016,304,3,47,1
